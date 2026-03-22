@@ -6,7 +6,7 @@
 <br/>
 
 [![X](https://img.shields.io/badge/@snf__labs-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/snf_labs)
-[![LinkedIn](https://img.shields.io/badge/SNF_Labs-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/company/snf-labs)
+[![LinkedIn](https://img.shields.io/badge/SNF_Labs-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/snflabs/)
 [![Instagram](https://img.shields.io/badge/@snf__labs-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/snf_labs)
 [![Email](https://img.shields.io/badge/snflabs.io@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:snflabs.io@gmail.com)
 
